@@ -14,7 +14,7 @@ This is hard because shrinking an image throws information away. Each small pixe
 - **An image is a grid of numbers:** a 32 × 32 colour image is 3 × 32 × 32 numbers (red, green and blue values), each between 0 and 1.
 - **A neural network is a function with adjustable numbers called weights (parameters):** it takes the small image in and outputs a big image. This network has 245,507 weights.
 - **Training is done to find good weights:** the network is shown an input, its output is compared with the correct answer, and it measures how wrong it is (the **loss**). Every weight is then nudged slightly in the direction that reduces the loss. This is repeated thousands of times to minimise the loss.
-- **Calculus works out which way to nudge each weight:** the chain rule is used to backpropagate through the network and find the derivative of the loss with respect to each weight (Handout 05). The **optimiser** then decides how big each nudge is.
+- **Calculus works out which way to nudge each weight:** the chain rule is used to backpropagate through the network and find the derivative of the loss with respect to each weight. The **optimiser** then decides how big each nudge is.
 
 ---
 
